@@ -12,4 +12,4 @@ Everything in this repository is public, including commit history. Keep private 
 
 ### 2026-12-27
 
-Added the newsletter homepage and publishing instructions.
+Added the newsletter homepage and publishing instructions. Published the keyboard shortcuts newsletter for Windows and Mac.
