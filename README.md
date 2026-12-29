@@ -17,3 +17,5 @@ Added the newsletter homepage and publishing instructions. Published the keyboar
 ### 2026-12-29
 
 Published four newsletters: the missing Copilot button in Excel, PDF conversion and splitting, monday Sidekick, and Excel level 1. Linked them from the homepage.
+
+Published the monday Notetaker guide and the responsible AI and data security guidelines.
